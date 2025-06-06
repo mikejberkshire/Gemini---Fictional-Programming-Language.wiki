@@ -49,11 +49,11 @@ Gemini has been tested on a lightweight virtual machine (**GVM**) and is compati
 
 ## Project Status
 
-Gemini remains in experimental beta, last updated in early 2015. The compiler is functional, but formal documentation is sparse. After Jeroslav Blythe’s passing, development was halted — though maintained by fans at the Liverpool Tech Archive.
+Gemini remains in experimental alpha, last updated in early 2015. The compiler is functional, but formal documentation is sparse. After Jeroslav Blythe’s tragic passing, development was halted — though maintained by fans at the Liverpool Tech Archive.
 
 ## Legacy
 
-> "He thought that programming ought to develop along with you. As with a language — not only of code, but of you."  
+> "My dad thought that programming ought to develop along with you. As with a language — not only of code, but of you."  
 > — *Naomi Blythe, author's daughter*
 
 ---
@@ -71,6 +71,8 @@ United Kingdom
 **Call:** +44 1632 079 5129  
 **Contact:** [naomi.a.blythe@auroralogic.uk](mailto:naomi.a.blythe@auroralogic.uk)
 
+*Contact: Naomi Blythe — Founder’s Successor & Director of Development*
+
 ---
 
 ## Buenos Aires Office
@@ -84,6 +86,8 @@ C1021ABC — Buenos Aires, Argentina
 
 **Call:** +54 11 5555 3982  
 **Contact:** [giovanni.gutierrez@gemini-tech.ar](mailto:giovanni.gutierrez@gemini-tech.ar)
+
+*Contact: Giovanni Gutierrez — Special Relations*
 
 ## Bali Office
 
@@ -113,5 +117,15 @@ Ulitsa Erkindik 58, Etazh 3
 **Contact:** dastan.arystanbek@gemini-tech.kg
 
 *Contact: Dastan Arystanbek — Systems Integration and Legacy Projects*
+
+## The Hague Office
+
+For European operations, contact:
+
+### The Hague Office 
+**Contact:** Wolfgang Humboldt  
+**Address:** Raamweg 104B, 2596 HL Den Haag, Netherlands  
+**Phone:** +31 70 555 4902  
+**Email:** wolfgang.humboldt@gemini-tech.nl
 
 > *Note: All names, addresses, and organizations are fictional and used for narrative and technical demonstrative purposes only.*
