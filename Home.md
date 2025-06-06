@@ -71,4 +71,47 @@ United Kingdom
 **Call:** +44 1632 079 5129  
 **Contact:** [naomi.a.blythe@auroralogic.uk](mailto:naomi.a.blythe@auroralogic.uk)
 
-> **Note:** *Gemini, Aurora Logic Ltd., and the Blythe family are fictional entities created for narrative and technical demonstration purposes.*
+---
+
+## Buenos Aires Office
+
+For Latin American inquiries, contact our regional liaison:
+
+**Edificio Aurora Logic Ltd.**  
+Av. de las Cenizas 1842, Piso 9  
+Barrio Norte, CABA  
+C1021ABC — Buenos Aires, Argentina
+
+**Call:** +54 11 5555 3982  
+**Contact:** [giovanni.gutierrez@gemini-tech.ar](mailto:giovanni.gutierrez@gemini-tech.ar)
+
+## Bali Office
+
+For Southeast Asian outreach and development inquiries, contact:
+
+**Gemini Bali Office**  
+Jl. Cendana No. 23A  
+Seminyak, Kuta, Kabupaten Badung  
+Bali 80361, Indonesia
+
+**Call:** +62 361 555 3347  
+**Contact:** phillip.sweeney@gemini-tech.id
+
+*Contact: Phillip Sweeney — APAC Developer Relations*
+
+---
+
+## Bishkek Office
+
+For Central Asian operations, technical archives, and special systems inquiries, contact:
+
+**Gemini Bishkek Office**  
+Ulitsa Erkindik 58, Etazh 3  
+720040 Bishkek, Kyrgyzstan
+
+**Call:** +996 312 555 201  
+**Contact:** dastan.arystanbek@gemini-tech.kg
+
+*Contact: Dastan Arystanbek — Systems Integration and Legacy Projects*
+
+> *Note: All names, addresses, and organizations are fictional and used for narrative and technical demonstrative purposes only.*
