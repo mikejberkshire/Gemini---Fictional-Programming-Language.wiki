@@ -122,7 +122,8 @@ Ulitsa Erkindik 58, Etazh 3
 
 For European operations, contact:
 
-**The Hague Office** 
+**The Hague Office**
+
 Raamweg 104B, 2596 HL 
 Den Haag, Netherlands 
 
