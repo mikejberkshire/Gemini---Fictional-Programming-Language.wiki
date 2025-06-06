@@ -122,10 +122,13 @@ Ulitsa Erkindik 58, Etazh 3
 
 For European operations, contact:
 
-### The Hague Office 
-**Contact:** Wolfgang Humboldt  
-**Address:** Raamweg 104B, 2596 HL Den Haag, Netherlands  
+**The Hague Office** 
+Raamweg 104B, 2596 HL 
+Den Haag, Netherlands 
+
 **Phone:** +31 70 555 4902  
 **Email:** wolfgang.humboldt@gemini-tech.nl
+
+*Contact: Wolfgang Humboldt - Legal & Technical Affairs*
 
 > *Note: All names, addresses, and organizations are fictional and used for narrative and technical demonstrative purposes only.*
